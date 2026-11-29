@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/icon.png" alt="UniversityStuff icon" width="120"></p>
+
 # University Informatics Coursework
 
 University informatics exercises and course projects collected by subject. The repository includes independent C++, C#, Java, SQL, TypeScript, and notebook-based work rather than one application.
